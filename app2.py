@@ -1,10 +1,9 @@
 import streamlit as st
-import pickle
+import joblib
 import pandas as pd
 
 # Load the trained model
-with open('best_model.pkl', 'rb') as f:
-    model = pickle.load(f)
+model = joblib.load("best_model.pkl")
 
 # UI Title
 st.title("Placement Prediction App")
